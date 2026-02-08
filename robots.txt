@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: http://localhost/ilalang-property/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /assets/
+
+# Allow important directories
+Allow: /css/
+Allow: /js/
+Allow: /images/

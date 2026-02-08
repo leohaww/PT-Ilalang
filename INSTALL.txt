@@ -1,0 +1,84 @@
+====================================================================
+WEBSITE PROPERTI PT ILALANG ARSITEK - PANDUAN INSTALASI
+====================================================================
+
+LANGKAH-LANGKAH INSTALASI:
+
+1. PERSIAPAN
+   - Install XAMPP/WAMP/MAMP/Laragon
+   - Start Apache dan MySQL
+
+2. EXTRACT FILE
+   - Extract file ZIP ke folder htdocs
+   - Lokasi: C:\xampp\htdocs\ilalang-property
+
+3. BUAT DATABASE
+   - Buka http://localhost/phpmyadmin
+   - Klik "Database"
+   - Buat database baru: ilalang_property
+   - Charset: utf8_general_ci
+
+4. IMPORT DATABASE
+   - Pilih database ilalang_property
+   - Klik tab "Import"
+   - Pilih file database.sql
+   - Klik "Go"
+
+5. KONFIGURASI (Opsional)
+   - Edit file includes/config.php
+   - Sesuaikan username/password MySQL jika berbeda
+
+6. AKSES WEBSITE
+   - Buka browser
+   - Ketik: http://localhost/ilalang-property
+   - Website siap digunakan!
+
+====================================================================
+
+INFORMASI PENTING:
+
+Default Database:
+- Host: localhost
+- Username: root
+- Password: (kosong)
+- Database: ilalang_property
+
+Data Demo:
+- 3 properti contoh sudah tersedia
+- 3 testimoni sudah tersedia
+- 3 artikel sudah tersedia
+
+Folder Penting:
+- images/ : Upload gambar properti di sini
+- css/ : File CSS
+- js/ : File JavaScript
+- includes/ : File konfigurasi
+
+====================================================================
+
+TROUBLESHOOTING:
+
+1. Error "Connection Failed"
+   → Pastikan MySQL running
+   → Cek config.php
+
+2. Gambar tidak muncul
+   → Upload gambar ke folder images/
+   → Gunakan format: JPG, PNG
+
+3. Form tidak berfungsi
+   → Cek database sudah diimport
+   → Cek tabel bookings ada
+
+====================================================================
+
+KONTAK SUPPORT:
+Email: ilalang.corp@gmail.com
+WhatsApp: 0811 319 8800
+
+====================================================================
+
+Terima kasih telah menggunakan Website Properti PT Ilalang Arsitek!
+
+Better Design, Better Value
+====================================================================

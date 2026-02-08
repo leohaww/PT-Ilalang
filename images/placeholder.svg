@@ -1,0 +1,12 @@
+<!-- Placeholder SVG for images -->
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#f0f0f0"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" 
+        font-family="Arial, sans-serif" font-size="24" fill="#999">
+    PT Ilalang Arsitek
+  </text>
+  <text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle" 
+        font-family="Arial, sans-serif" font-size="16" fill="#666">
+    Upload gambar properti di sini
+  </text>
+</svg>
